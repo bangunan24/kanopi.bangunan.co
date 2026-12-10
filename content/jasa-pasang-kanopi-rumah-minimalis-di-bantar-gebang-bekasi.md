@@ -1,7 +1,7 @@
 ---
 title: Jasa Pasang Kanopi Rumah Minimalis di Bantar Gebang Bekasi
 date: '2026-07-01'
-lastmod: "2026-10-22"
+lastmod: "2026-12-10"
 categories:
   - biaya
 description: >-
@@ -49,7 +49,7 @@ Kami memahami pentingnya anggaran. Oleh karena itu, kami menawarkan harga yang k
 
 {{< table-tables table="table2" >}}
 
-Apakah Anda sudah mempertimbangkan untuk memasang kanopi di rumah Anda? Banyak pemilik rumah di Bantar Gebang Bekasi yang telah merasakan manfaatnya. Kanopi dapat digunakan untuk berbagai keperluan, mulai dari melindungi garasi mobil, area parkir, hingga mempercantik teras rumah.
+Apakah Anda sudah mempertimbangkan untuk memasang kanopi di rumah Anda? Banyak pemilik rumah di Bantar Gebang Bekasi yang telah merasakan [manfaatnya](/jasa-pasang-kanopi-rumah-minimalis-di-bojongmangu-bekasi/). Kanopi dapat digunakan untuk berbagai keperluan, mulai dari melindungi garasi mobil, area parkir, hingga mempercantik teras rumah.
 
 Harga kanopi rumah bervariasi tergantung pada kualitas material yang digunakan. Kami menawarkan berbagai pilihan, mulai dari material standar hingga material premium, sehingga Anda dapat memilih yang sesuai dengan anggaran dan kebutuhan Anda. Untuk informasi harga terkini, silakan lihat tabel harga di bawah ini atau hubungi tim kami.
 
